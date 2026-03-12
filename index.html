@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PassForge — DSA Password Generator | KL University</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ── BACKGROUND FX ── -->
+  <div class="grid-bg"></div>
+  <div class="scanlines"></div>
+  <div id="particles-container"></div>
+
+  <!-- ══════════ HEADER ══════════ -->
+  <header id="main-header">
+    <div class="logo">⬡ PASS<span>FORGE</span></div>
+    <nav id="main-nav">
+      <button class="nav-btn active" data-page="home">Home</button>
+      <button class="nav-btn" data-page="generator">Generator</button>
+      <button class="nav-btn" data-page="vault">Vault</button>
+      <button class="nav-btn" data-page="search">Search</button>
+      <button class="nav-btn" data-page="sort">Sort</button>
+      <button class="nav-btn" data-page="stack">Stack</button>
+      <button class="nav-btn" data-page="queue">Queue</button>
+      <button class="nav-btn" data-page="linkedlist">Linked List</button>
+      <button class="nav-btn" data-page="hashing">Hashing</button>
+      <button class="nav-btn" data-page="javacode">Java Code</button>
+    </nav>
+    <div class="status-indicator"><span class="ping-dot"></span>SECURE · ONLINE</div>
+  </header>
+
+  <!-- ══════════ PAGES ══════════ -->
+  <main id="app">
+
+    <!-- HOME -->
+    <div class="page active" id="page-home">
+      <section class="hero">
+        <div class="hero-tag">// KL University · CSE-1 · 25SC1204E · PBL Project Status 3</div>
+        <h1>Pass<span class="glow-text">Forge</span><br/><span class="pink-text">Secure</span> Your Digital Life</h1>
+        <p class="hero-sub">Automatic Password Generator — Demonstrating Arrays, Stacks, Queues, Linked Lists, Searching, Sorting &amp; Hashing with full Java code.</p>
+        <div class="home-cards" id="home-cards"></div>
+        <div class="project-info">
+          TOPIC: AUTOMATIC PASSWORD GENERATOR · SECURE YOUR DIGITAL LIFE<br/>
+          KL University · Dept. of CSE-1 · Course Code: 25SC1204E · PBL Project 2025-26
+        </div>
+      </section>
+    </div>
+
+    <!-- GENERATOR -->
+    <div class="page" id="page-generator">
+      <div class="sec-head"><h2>Password Generator</h2><span class="sec-tag">Core Feature</span><span class="co-badge">CO5 · CO6</span></div>
+      <div id="generator-root"></div>
+    </div>
+
+    <!-- VAULT -->
+    <div class="page" id="page-vault">
+      <div class="sec-head"><h2>Password Vault</h2><span class="sec-tag">Array / List ADT</span><span class="co-badge">CO2</span></div>
+      <div id="vault-root"></div>
+    </div>
+
+    <!-- SEARCH -->
+    <div class="page" id="page-search">
+      <div class="sec-head"><h2>Search Algorithms</h2><span class="sec-tag">Linear &amp; Binary</span><span class="co-badge">CO1</span></div>
+      <div id="search-root"></div>
+    </div>
+
+    <!-- SORT -->
+    <div class="page" id="page-sort">
+      <div class="sec-head"><h2>Sorting Visualizer</h2><span class="sec-tag">CO1 · All 6 Algorithms</span><span class="co-badge">CO1</span></div>
+      <div id="sort-root"></div>
+    </div>
+
+    <!-- STACK -->
+    <div class="page" id="page-stack">
+      <div class="sec-head"><h2>Stack ADT</h2><span class="sec-tag">LIFO · Password History</span><span class="co-badge">CO3</span></div>
+      <div id="stack-root"></div>
+    </div>
+
+    <!-- QUEUE -->
+    <div class="page" id="page-queue">
+      <div class="sec-head"><h2>Queue ADT</h2><span class="sec-tag">FIFO · Batch Scheduler</span><span class="co-badge">CO3</span></div>
+      <div id="queue-root"></div>
+    </div>
+
+    <!-- LINKED LIST -->
+    <div class="page" id="page-linkedlist">
+      <div class="sec-head"><h2>Linked List ADT</h2><span class="sec-tag">Singly · Doubly · Circular</span><span class="co-badge">CO2</span></div>
+      <div id="linkedlist-root"></div>
+    </div>
+
+    <!-- HASHING -->
+    <div class="page" id="page-hashing">
+      <div class="sec-head"><h2>Hash Table</h2><span class="sec-tag">Chaining &amp; Open Addressing</span><span class="co-badge">CO4</span></div>
+      <div id="hashing-root"></div>
+    </div>
+
+    <!-- JAVA CODE -->
+    <div class="page" id="page-javacode">
+      <div class="sec-head"><h2>Java Source Code</h2><span class="sec-tag">Complete Implementation</span><span class="co-badge">CO1–CO6</span></div>
+      <div id="javacode-root"></div>
+    </div>
+
+  </main>
+
+  <footer>
+    <span class="glow-text">PassForge</span> — Automatic Password Generator &amp; DSA Showcase |
+    KL University · CSE-1 · 25SC1204E · Data Structures and Algorithms - I · 2025–2026 Even Sem
+  </footer>
+
+  <!-- ══════════ JS MODULES (load order matters) ══════════ -->
+  <!-- DSA Core -->
+  <script src="dsa/Array.js"></script>
+  <script src="dsa/Stack.js"></script>
+  <script src="dsa/Queue.js"></script>
+  <script src="dsa/LinkedList.js"></script>
+  <script src="dsa/HashTable.js"></script>
+  <script src="dsa/Searching.js"></script>
+  <script src="dsa/Sorting.js"></script>
+
+  <!-- UI Modules -->
+  <script src="js/utils.js"></script>
+  <script src="js/generator.js"></script>
+  <script src="js/vault.js"></script>
+  <script src="js/searchUI.js"></script>
+  <script src="js/sortUI.js"></script>
+  <script src="js/stackUI.js"></script>
+  <script src="js/queueUI.js"></script>
+  <script src="js/linkedlistUI.js"></script>
+  <script src="js/hashingUI.js"></script>
+  <script src="js/javacode.js"></script>
+
+  <!-- App Bootstrap -->
+  <script src="js/app.js"></script>
+
+</body>
+</html>
